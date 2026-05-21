@@ -1,1 +1,5 @@
-Versiune combinata
+#<<<<<<< HEAD
+#Versiune MASTER
+#=======
+#Versiune CONFLICT branch
+#>>>>>>> conflict-branch
